@@ -1,0 +1,9 @@
+# Ignore everything
+*
+
+# But not these files...
+!.gitignore
+!input.csv
+!space_resection.py
+!readme.md
+# etc...
