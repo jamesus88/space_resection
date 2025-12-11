@@ -1,6 +1,7 @@
 ---
 title: Space Resection
 author: Aidan Hurwitz
+date: December 2025
 ---
 # Space Resection
 **Aidan Hurwitz** | *Version: 1.0.0*
